@@ -1,5 +1,7 @@
 build/
 source/
 frames/
+v2work/
 *.keystore
 *.mp4
+*.idsig
