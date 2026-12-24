@@ -1,0 +1,5 @@
+build/
+source/
+frames/
+*.keystore
+*.mp4
